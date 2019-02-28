@@ -1,0 +1,1 @@
+wget:brew install wget
